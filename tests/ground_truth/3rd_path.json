@@ -1,0 +1,779 @@
+{
+  "report": "3rd_path",
+  "source_pdf": "Reports/3rd path (1) (1).pdf",
+  "page_count": 10,
+  "pages": [
+    {
+      "page": 1,
+      "section": "BLOOD EXAMINATION",
+      "rows": [
+        {
+          "name": "C-PEPTIDE SERUM",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "2.56",
+          "unit": "ng/ml.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "0.5 - 2.0"
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "Three-column layout under the bold header line 'Investigation / Observed value / Reference Range'. Only one result row on the page; everything else is the redacted letterhead, the redacted patient block and a redacted signature box at the bottom right."
+    },
+    {
+      "page": 2,
+      "section": "LIPID PROFILE",
+      "rows": [
+        {
+          "name": "TRIGLYCERIDES",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "124.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Below 150"
+        },
+        {
+          "name": "CHOLESTEROL",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "121.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Below 200"
+        },
+        {
+          "name": "HDL Cholesterol (Direct)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "27.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "More than 40 (M) More than 50 (F)"
+        },
+        {
+          "name": "LDL Cholesterol (Direct)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "68.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Below 100"
+        },
+        {
+          "name": "Triglycerides/HDL",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "4.59",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Below 4"
+        },
+        {
+          "name": "LDL/HDL",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "2.52",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Below 4"
+        },
+        {
+          "name": "Risk Ratio",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "4.48",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "upto 5 : 1"
+        },
+        {
+          "name": "VLDL",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "26.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "upto 40"
+        },
+        {
+          "name": "Non HDL (calculated)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "94.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "upto 130"
+        }
+      ],
+      "prose": [
+        "Remark : Above values are Recommended for diabetes population -",
+        "ADA 2021 (American Diabetics Association)",
+        "NCEP 2020 (National Cholestrol Education Programme)"
+      ],
+      "unreadable": [],
+      "notes": "HDL Cholesterol (Direct) is the only row here whose reference range wraps onto a second line ('More than 40 (M)' above 'More than 50 (F)'); it is recorded as one range string. Three rows (Triglycerides/HDL, LDL/HDL, Risk Ratio) are dimensionless and print no unit at all. The 'Remark :' block is a three-line hanging-indent paragraph below the last row; 'Cholestrol' in the NCEP line is spelled that way on the paper."
+    },
+    {
+      "page": 3,
+      "section": "BLOOD EXAMINATION",
+      "rows": [
+        {
+          "name": "SERUM B12 LEVEL",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "203.00",
+          "unit": "pg/ml",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "100 to 1000"
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "SERUM B12 LEVEL layout, examined closely. The page holds exactly one result and the tabular region is only two text lines tall. Line 1 is the bold column header 'Investigation' (left margin) / 'Observed value' (centre) / 'Reference Range' (right). Then a gap of roughly one blank line. Line 2 is the single data line, on one baseline: 'SERUM B12 LEVEL' flush left at the same x as 'Investigation'; '203.00 pg/ml' centred under 'Observed value' with the number in bold and the unit in regular weight - and note the unit prints with NO trailing dot, unlike 'ng/ml.' and 'mg/dl.' elsewhere in this report; '100 to 1000' under 'Reference Range', word 'to' spelled out rather than a dash. There are no ruling lines, no shading and no other rows - the only structural cues are column x-alignment and that single blank-line gap. That is why a table-structure model can fold the data line into the header row and lose the value: header and data are the only two rows it sees, and they are separated by more whitespace than a normal row pitch. Everything else on the page is redacted (letterhead band, patient block, signature box at bottom right)."
+    },
+    {
+      "page": 4,
+      "section": "BLOOD EXAMINATION",
+      "rows": [
+        {
+          "name": "P.S.A. (PROSTATIC SPECIFIC ANTIGEN)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "0.28",
+          "unit": "ng/ml.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Normal Below 4.0 Border Line 4.0 - 10.0"
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "Single result row. The test name is long enough that it runs right up to the value column, so 'P.S.A. (PROSTATIC SPECIFIC ANTIGEN)' and '0.28 ng/ml.' nearly touch. The reference range is printed across two lines ('Normal Below 4.0' above 'Border Line 4.0 - 10.0') and is recorded as one range string."
+    },
+    {
+      "page": 5,
+      "section": "URINE EXAMINATION",
+      "rows": [
+        {
+          "name": "Protein",
+          "section_override": "CHEMICAL EXAMINATION",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Sugar",
+          "section_override": "CHEMICAL EXAMINATION",
+          "kind": "qualitative",
+          "value": "Present +++",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Acetone/Ketones",
+          "section_override": "CHEMICAL EXAMINATION",
+          "kind": "qualitative",
+          "value": "Absent",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "BS/BP",
+          "section_override": "CHEMICAL EXAMINATION",
+          "kind": "qualitative",
+          "value": "Absent",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Blood",
+          "section_override": "CHEMICAL EXAMINATION",
+          "kind": "qualitative",
+          "value": "Absent",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Urobilinogen",
+          "section_override": "CHEMICAL EXAMINATION",
+          "kind": "qualitative",
+          "value": "Absent",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Red Blood Cells",
+          "section_override": "MICROSCOPIC EXAMINATION",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Pus Cells",
+          "section_override": "MICROSCOPIC EXAMINATION",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Epithelial cells",
+          "section_override": "MICROSCOPIC EXAMINATION",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Casts",
+          "section_override": "MICROSCOPIC EXAMINATION",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Crystals",
+          "section_override": "MICROSCOPIC EXAMINATION",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Other Findings",
+          "section_override": "MICROSCOPIC EXAMINATION",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "Completely different layout from the other result pages: there is no 'Investigation / Observed value / Reference Range' header line and no reference-range column at all. Instead the page heading 'URINE EXAMINATION' is followed by two letter-spaced sub-headings, 'CHEMICAL EXAMINATION' and 'MICROSCOPIC EXAMINATION', each with a tight block of 'name<gap>: value' lines (single line pitch, no blank line between rows). Every value is a word verdict in bold; no row prints a unit or a range. There is no PHYSICAL EXAMINATION block on this page. 'Epithelial cells' is printed with a lowercase c."
+    },
+    {
+      "page": 6,
+      "section": "DIABETIC NEPHROPATHY SCREENING",
+      "rows": [
+        {
+          "name": "Urinary Albumin Excretion",
+          "section_override": "MICROALBUMIN",
+          "kind": "numeric",
+          "value": "29.00",
+          "unit": "ug. albumin/mg of creatinine.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Macroalbuminurea",
+          "section_override": "MICROALBUMIN",
+          "kind": "qualitative",
+          "value": "Negative",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Leucocytes",
+          "section_override": "MICROALBUMIN",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Erythrocytes",
+          "section_override": "MICROALBUMIN",
+          "kind": "qualitative",
+          "value": "Nil",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        }
+      ],
+      "prose": [
+        "Urine also examined for"
+      ],
+      "unreadable": [],
+      "notes": "'name<gap>: value' layout again, with no reference-range column and no range printed for any row. The single letter-spaced sub-heading is 'MICROALBUMIN'. The unit on Urinary Albumin Excretion is a whole printed phrase, 'ug. albumin/mg of creatinine.', complete with two dots; it is not a symbolic unit and its width pushes the line well past where the range column sits on other pages. The bare line 'Urine also examined for' is a lead-in with no colon and no value, printed between the first row and the three qualitative rows that follow. The page also carries the signing pathologist's signature block at the bottom right (deliberately not recorded)."
+    },
+    {
+      "page": 7,
+      "section": "COMPLETE BLOOD COUNT",
+      "rows": [
+        {
+          "name": "HEMOGLOBIN",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "12.60",
+          "unit": "g/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "12-14 (F) 14-18 (M)"
+        },
+        {
+          "name": "TOTAL LEUCOCYTE COUNT",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "9200",
+          "unit": "/Cu.mm.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "4000-11000"
+        },
+        {
+          "name": "Neutrophils",
+          "section_override": "DIFFERENTIAL LEUCOCYTE",
+          "kind": "numeric",
+          "value": "70",
+          "unit": "%",
+          "secondary_value": "6440",
+          "secondary_unit": null,
+          "printed_range": "40-75(1600-8250)"
+        },
+        {
+          "name": "Lymphocytes",
+          "section_override": "DIFFERENTIAL LEUCOCYTE",
+          "kind": "numeric",
+          "value": "25",
+          "unit": "%",
+          "secondary_value": "2300",
+          "secondary_unit": null,
+          "printed_range": "20-40(800-4400)"
+        },
+        {
+          "name": "Eosinophils",
+          "section_override": "DIFFERENTIAL LEUCOCYTE",
+          "kind": "numeric",
+          "value": "05",
+          "unit": "%",
+          "secondary_value": "460",
+          "secondary_unit": null,
+          "printed_range": "0-6(30-350)"
+        },
+        {
+          "name": "Monocytes",
+          "section_override": "DIFFERENTIAL LEUCOCYTE",
+          "kind": "numeric",
+          "value": "00",
+          "unit": "%",
+          "secondary_value": "0",
+          "secondary_unit": null,
+          "printed_range": "0-10(80-1100)"
+        },
+        {
+          "name": "Basophils",
+          "section_override": "DIFFERENTIAL LEUCOCYTE",
+          "kind": "numeric",
+          "value": "00",
+          "unit": "%",
+          "secondary_value": "0",
+          "secondary_unit": null,
+          "printed_range": "0-1(0-40)"
+        },
+        {
+          "name": "P.C.V.",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "36",
+          "unit": "%",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "35-40 (F) 40-52 (M)"
+        },
+        {
+          "name": "R.B.C. COUNT",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "4.00",
+          "unit": "mill./Cu.mm.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "3.5-5.5 (F) 4.5-6.5 (M)"
+        },
+        {
+          "name": "M.C.V.",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "90.00",
+          "unit": "fL",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "76-96"
+        },
+        {
+          "name": "M.C.H.",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "31.50",
+          "unit": "Pg",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "27-32"
+        },
+        {
+          "name": "M.C.H.C.",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "35.00",
+          "unit": "g/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "30-35"
+        },
+        {
+          "name": "PLATELETS",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "176",
+          "unit": "Thousands/Cu.mm.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "150-400"
+        },
+        {
+          "name": "RDW",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "14",
+          "unit": "%",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "11.5-14.5"
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "Three sex-dependent ranges wrap onto a second line and are recorded as one string each: HEMOGLOBIN '12-14 (F)' / '14-18 (M)', P.C.V. '35-40 (F)' / '40-52 (M)', R.B.C. COUNT '3.5-5.5 (F)' / '4.5-6.5 (M)'. The patient block is redacted, so nothing on the page says which half applies. 'DIFFERENTIAL LEUCOCYTE' is a sub-heading row rather than a result: on its own line it also prints a two-line column sub-header 'Absolute' / 'Counts' in the value column AND again in the range column, so that block briefly has four columns. The five differential rows are indented and each is prefixed with a '-' bullet ('-   Neutrophils'), which is not part of the analyte name. Their values print a percentage and then an absolute count in brackets on the same line ('70 % ( 6440 )', with spaces inside the brackets), and their printed ranges pack the same pair together with no space ('40-75(1600-8250)'). Eosinophils/Monocytes/Basophils keep leading zeros in the observed value ('05', '00'). Units on this page are idiosyncratic: '/Cu.mm.' begins with a slash, 'mill./Cu.mm.' and 'Thousands/Cu.mm.' name the multiplier in words, and 'Pg' is capitalised. The signing pathologist's signature block is at the bottom right (deliberately not recorded)."
+    },
+    {
+      "page": 8,
+      "section": "PERIPHERAL SMEAR",
+      "rows": [
+        {
+          "name": "RBCs",
+          "section_override": "PERIPHERAL SMEAR",
+          "kind": "qualitative",
+          "value": "Are Normocytic Hypochromic Polychromatophilia not seen (No evidence of Hemolysis)",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "WBCs",
+          "section_override": "PERIPHERAL SMEAR",
+          "kind": "qualitative",
+          "value": "No abnormality seen.",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Toxix Granules",
+          "section_override": "PERIPHERAL SMEAR",
+          "kind": "qualitative",
+          "value": "Absent",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Leucocyte Count",
+          "kind": "qualitative",
+          "value": "Normal",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Neutrophil count",
+          "kind": "qualitative",
+          "value": "normal",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Lymphocyte count",
+          "kind": "qualitative",
+          "value": "normal",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Eosinophils Count",
+          "kind": "qualitative",
+          "value": "Normal",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "PLATELETS",
+          "section_override": "PERIPHERAL SMEAR",
+          "kind": "qualitative",
+          "value": "Adequate and morphologicaly normal.",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "IMMATURE CELLS",
+          "section_override": "PERIPHERAL SMEAR",
+          "kind": "qualitative",
+          "value": "Not Seen",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "PARASITE",
+          "section_override": "PERIPHERAL SMEAR",
+          "kind": "qualitative",
+          "value": "Not Seen",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "OTHER FINDINGS",
+          "section_override": "PERIPHERAL SMEAR",
+          "kind": "qualitative",
+          "value": "Not seen",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "Reticulocytes",
+          "section_override": "RETICULOCYTE COUNT",
+          "kind": "numeric",
+          "value": "1.10",
+          "unit": "%",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "0.5 - 2.0"
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "Two independent report sections share this one page, separated by a full-width horizontal rule: 'PERIPHERAL SMEAR' on the top half (recorded in section_override as PERIPHERAL SMEAR) and 'RETICULOCYTE COUNT' on the bottom half (section_override RETICULOCYTE COUNT), the latter with its own 'Investigation / Observed value / Reference Range' header line. This is also the only page in the report with no letterhead band at all - the top ~12% of the page is blank white and the patient block starts lower down than on every other page. In the smear half each name is prefixed with a '*' bullet ('* RBCs'), which is not part of the analyte name, and the value column is a block of colon-led lines rather than one value per name. RBCs heads a two-line block: ': Are Normocytic Hypochromic' (space after the colon) with the unattached continuation 'Polychromatophilia not seen (No evidence of Hemolysis)' on the line below, which has no colon of its own and is recorded as prose. WBCs heads a six-line block whose lines all start with a colon and no space (':No abnormality seen.'), and one of those lines is itself a nested name/value pair, ':Toxix Granules : Absent' - recorded here as its own row, spelled 'Toxix' as printed. The remaining four WBCs lines are sentences and go to prose. 'Adequate and morphologicaly normal.' is spelled with one l as printed. Note the inconsistent casing between 'Not Seen' (IMMATURE CELLS, PARASITE) and 'Not seen' (OTHER FINDINGS). In the reticulocyte half the value column prints two stacked lines, '1.10 %' and '(Normal)' below it; '(Normal)' is a free-text annotation, not a second number, so it is recorded as prose rather than a secondary_value. Reconciled with 1st_path page 7, which prints the same template: the RBCs value cell's second line is joined into that value rather than kept as prose; the four '<name> is <verdict>' lines under WBCs are recorded as rows; and '(Normal)', printed on its own line beneath the Reticulocytes value, is a one-word annotation rather than a result or narrative, so it is described here instead of being recorded as prose."
+    },
+    {
+      "page": 9,
+      "section": "BLOOD EXAMINATION",
+      "rows": [
+        {
+          "name": "GLUCOSE (FASTING)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "104.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "70 - 100"
+        },
+        {
+          "name": "GLUCOSE (POSTPRANDIAL)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "303.00",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Up To 140"
+        },
+        {
+          "name": "SGPT",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "32.00",
+          "unit": "IU/l",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Male 0-40 Female 0-31"
+        },
+        {
+          "name": "SGOT",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "34.00",
+          "unit": "IU/l",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "5 - 34"
+        },
+        {
+          "name": "Fib-4",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "2.0490",
+          "unit": null,
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Low Risk : < 1.3 Intermediate Risk : 1.3 - 2.62 High Risk : > 2.62"
+        },
+        {
+          "name": "CREATININE",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "0.99",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "0 - 1 Month 0.0 to 0.1 1 - 12 Month 0.1 to 0.8 1 - 16 Years 0.2 to 1.0 Adult : Male 0.6 to 1.2 Female 0.5 to 1.1"
+        },
+        {
+          "name": "eGFR",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "82.4",
+          "unit": "mL/min/1.73m2",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": null
+        },
+        {
+          "name": "RHEUMATOID FACTOR",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "1.00",
+          "unit": "Iu/mL",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "0 - 39 Negative 40 - 79 Border Line"
+        },
+        {
+          "name": "URIC ACID",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "6.50",
+          "unit": "mg/dl.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Male 3.5 - 7.2 Female 2.5 - 6.2"
+        },
+        {
+          "name": "HBA1c (Glycated HB)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "8.90",
+          "unit": "%",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "4.0-6.0"
+        },
+        {
+          "name": "C.R.P.",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "3.70",
+          "unit": "mg/L.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "0.5 TO 5"
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "The densest page, and the one with the most awkward ranges. Four ranges wrap over multiple lines and are each recorded as one string: SGPT ('Male 0-40' / 'Female 0-31'), Fib-4 (three risk bands, each with its own colon and an inequality sign, '< 1.3' and '> 2.62'), RHEUMATOID FACTOR ('0 - 39 Negative' / '40 - 79 Border Line'), URIC ACID ('Male 3.5 - 7.2' / 'Female 2.5 - 6.2'), and CREATININE, whose range is five lines of age bands ending in a sex split ('Adult : Male 0.6 to 1.2' / 'Female 0.5 to 1.1'). Because those five-line and two-line ranges are deep, the range column vertically overlaps the next one or two rows' name/value lines. eGFR is the one row on this page that prints no reference range at all. eGFR's unit prints the 2 of 1.73m2 as a superscript glyph; it is transcribed flat as 'mL/min/1.73m2'. Range wording is inconsistent even within the page: '70 - 100', 'Up To 140', '4.0-6.0' (no spaces), '0.5 TO 5' (capitals), 'to' spelled out in the CREATININE bands. Fib-4 is a calculated index and prints no unit. Units are cased inconsistently: 'IU/l' here versus 'Iu/mL' one row later, and 'mg/L.' versus 'mg/dl.'."
+    },
+    {
+      "page": 10,
+      "section": "THYROID FUNCTION TEST",
+      "rows": [
+        {
+          "name": "ANTI TPO (ANTI MICROSOMAL)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "1.00",
+          "unit": "Iu/mL",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "Below 12"
+        },
+        {
+          "name": "FREE T4",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "0.88",
+          "unit": "ng/dL.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "0.7- 1.50"
+        },
+        {
+          "name": "TSH (THYROID STIMULATING HORMONE) (Ultra High Sensitive)",
+          "section_override": null,
+          "kind": "numeric",
+          "value": "3.52",
+          "unit": "µIU/ml.",
+          "secondary_value": null,
+          "secondary_unit": null,
+          "printed_range": "0.3 - 5.0"
+        }
+      ],
+      "prose": [],
+      "unreadable": [],
+      "notes": "The TSH analyte name is split across two lines: 'TSH (THYROID STIMULATING HORMONE)' on the value's own baseline, then '(Ultra High Sensitive)' on the line below at the left margin and in a visibly smaller point size. It is recorded as the full name joined with a single space. The value and range sit on the first of those two lines only, so the second line of the name has nothing to its right. FREE T4's range is printed '0.7- 1.50' - no space before the hyphen, one space after - unlike the spaced '0.3 - 5.0' two rows down. TSH's unit begins with a micro sign (U+00B5)."
+    }
+  ]
+}

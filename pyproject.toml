@@ -1,0 +1,29 @@
+[project]
+name = "medical-report-ocr"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "docling>=2.115.0",
+    "fastapi>=0.140.6",
+    # RapidOCR ships its English recognition models for the ONNX engine only; the
+    # torch-engine fallback is the Chinese model, which mis-reads Latin digits.
+    "onnxruntime>=1.20",
+    # Used directly to count pages before per-page conversion (see segmentation.py).
+    "pypdfium2>=4.30",
+    "python-multipart>=0.0.32",
+    "torch>=2.13.0",
+    "transformers>=5.8.1",
+    "uvicorn[standard]>=0.51.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+    "reportlab>=5.0.0",
+]
+dashboard = [
+    "requests>=2.31",
+    "streamlit>=1.28",
+]
